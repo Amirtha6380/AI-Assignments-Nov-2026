@@ -1,0 +1,9 @@
+{
+	"mcpServers": {
+		"agri-advisor": {
+			"type": "stdio",
+			"command": "C:\\python314\\python.exe",
+			"args": []
+		}
+	}
+}
